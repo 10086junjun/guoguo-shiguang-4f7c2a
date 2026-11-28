@@ -220,7 +220,7 @@ window.GG = window.GG || {};
   };
   GG.foodImg = function (file, pos, alt) {
     if (!file) return '';
-    return '<img src="' + GG.foodSrc(file) + '" alt="' + GG.esc(alt || '') + '" loading="lazy" decoding="async"' +
+    return '<img src="' + GG.foodSrc(file) + '" alt="' + GG.esc(alt || '') + '" decoding="async"' +
       (pos ? ' style="object-position:' + pos + '"' : '') +
       ' onerror="this.remove()">';
   };

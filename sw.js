@@ -1,6 +1,6 @@
 /* 果果食光 · 离线缓存（HTTP 部署时生效，file:// 打开会自动跳过）
    联网时优先拿最新文件，断网时回退到缓存，避免更新后看到旧页面。 */
-const CACHE = 'guoguo-v3';
+const CACHE = 'guoguo-v4';
 const ASSETS = [
   './',
   './index.html',
