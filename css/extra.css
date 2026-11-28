@@ -1,0 +1,123 @@
+/* ============================================================
+   果果食光 · 扩展页样式（消息 / 会员 / 我的评价）
+   ============================================================ */
+
+/* ---------- 消息中心 ---------- */
+.messages-page { background: #f5f6f8; }
+.messages-head { padding: calc(15px + var(--safe-t)) 16px 12px; background: #fff; }
+.messages-head h1 { font-size: 24px; font-weight: 900; letter-spacing: -0.5px; }
+.messages-head p { font-size: 10px; color: #9aa0a6; margin-top: 4px; }
+.message-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 0 12px 8px;
+  padding: 12px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+.message-item.unread { background: linear-gradient(180deg, #fffdf4, #fff); border: 1px solid #ffe9a8; }
+.message-icon {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: #fff6dc;
+  display: grid; place-items: center;
+  font-size: 19px;
+  flex: none;
+}
+.message-main { flex: 1; min-width: 0; }
+.message-main h4 { font-size: 12.5px; font-weight: 700; display: flex; align-items: center; gap: 5px; }
+.message-main h4 .unread-dot { width: 6px; height: 6px; border-radius: 50%; background: #ff4d3a; flex: none; }
+.message-main p { font-size: 10.5px; color: #8a9099; line-height: 1.55; margin-top: 3px; }
+.message-time { font-size: 8.5px; color: #b2b7bd; flex: none; padding-top: 2px; }
+.message-chev { color: #c9ced5; flex: none; align-self: center; }
+.message-empty { padding-top: 50px; }
+
+/* ---------- 安装指引 ---------- */
+.install-block { padding: 13px 0; border-bottom: 1px solid #f5f6f8; }
+.install-block:last-of-type { border-bottom: 0; }
+.install-block h4 { font-size: 12.5px; font-weight: 750; color: #2b2f34; }
+.install-block p { font-size: 10.5px; color: #7d838b; line-height: 1.75; margin-top: 5px; }
+.install-block b { color: #2b2f34; }
+
+/* ---------- 会员 ---------- */
+.member-page { background: #f5f6f8; }
+.member-hero {
+  padding: calc(18px + var(--safe-t)) 18px 26px;
+  background:
+    radial-gradient(100% 120% at 100% 0%, rgba(255, 209, 0, 0.22), transparent 55%),
+    radial-gradient(80% 100% at 0% 0%, rgba(255, 255, 255, 0.08), transparent 50%),
+    linear-gradient(160deg, #2c2b26, #1b1915);
+  color: #fff;
+  border-radius: 0 0 28px 28px;
+  position: relative;
+  overflow: hidden;
+}
+.member-hero::after {
+  content: "🐱";
+  position: absolute; right: -10px; bottom: -20px;
+  font-size: 130px; opacity: 0.07;
+  transform: rotate(-8deg);
+}
+.member-kicker { font-size: 9px; letter-spacing: 3px; color: rgba(255, 209, 0, 0.7); }
+.member-title { font-size: 30px; font-weight: 900; color: #ffd100; letter-spacing: -0.8px; margin-top: 10px; }
+.member-sub { font-size: 10.5px; color: rgba(255, 255, 255, 0.55); margin-top: 6px; line-height: 1.6; }
+.member-status {
+  display: inline-flex; align-items: center; gap: 4px;
+  margin-top: 15px;
+  padding: 5px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 209, 0, 0.28);
+  font-size: 9px;
+  color: #ffe08a;
+}
+.member-card {
+  margin: 12px;
+  background: linear-gradient(140deg, #3a3324, #2a2417);
+  border: 1px solid #5e4c22;
+  border-radius: 18px;
+  padding: 16px;
+  color: #fff;
+  box-shadow: 0 16px 34px rgba(50, 38, 10, 0.2);
+}
+.member-card h3 { font-size: 12px; color: #ffd100; letter-spacing: 1px; }
+.member-card .mc-price { display: flex; align-items: baseline; gap: 4px; margin-top: 10px; }
+.member-card .mc-price b { font-family: "DIN Alternate", "Helvetica Neue", sans-serif; font-size: 40px; font-weight: 850; color: #fff; letter-spacing: -1px; }
+.member-card .mc-price span { font-size: 10px; color: rgba(255, 255, 255, 0.45); }
+.member-card .mc-note { font-size: 9px; color: rgba(255, 255, 255, 0.45); margin-top: 6px; line-height: 1.6; }
+.member-benefits { margin: 0 12px 10px; background: #fff; border-radius: 16px; padding: 4px 14px; box-shadow: var(--shadow); }
+.member-benefit { display: flex; align-items: center; gap: 11px; padding: 13px 0; border-bottom: 1px solid #f7f8f9; }
+.member-benefit:last-child { border-bottom: 0; }
+.member-benefit .mb-icon {
+  width: 36px; height: 36px; border-radius: 11px;
+  background: #fff7df;
+  display: grid; place-items: center;
+  font-size: 19px; flex: none;
+}
+.member-benefit .mb-main { flex: 1; }
+.member-benefit .mb-main h4 { font-size: 12.5px; font-weight: 650; }
+.member-benefit .mb-main p { font-size: 9.5px; color: #a6abb2; margin-top: 2px; }
+.member-benefit .mb-right { font-size: 9px; color: #c9a227; font-weight: 650; }
+.member-actions { margin: 14px 12px 8px; }
+.member-actions .btn { width: 100%; height: 48px; font-size: 14px; }
+.member-actions .btn-gold { background: linear-gradient(180deg, #ffe36b, #ffcb05); color: #2b2118; box-shadow: 0 8px 22px rgba(255, 199, 0, 0.25); }
+.member-tip { text-align: center; font-size: 8.5px; color: #b2b7bd; line-height: 1.7; padding: 8px 28px 20px; }
+
+/* ---------- 我的评价 ---------- */
+.reviews-page { background: #f5f6f8; }
+.review-card { margin: 0 12px 9px; background: #fff; border-radius: 15px; padding: 13px 14px; box-shadow: var(--shadow); }
+.review-card .rc-head { display: flex; align-items: center; gap: 8px; }
+.review-card .rc-head .art { width: 34px; height: 34px; border-radius: 9px; flex: none; }
+.review-card .rc-head h4 { font-size: 12.5px; font-weight: 700; flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.review-card .rc-head span { font-size: 8.5px; color: #b2b7bd; }
+.review-card .rc-stars { font-size: 12px; color: #ffb400; letter-spacing: 2px; margin-top: 8px; }
+.review-card .rc-text { font-size: 11.5px; color: #4b4f56; line-height: 1.7; margin-top: 6px; }
+.review-card .rc-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.review-card .rc-tag { font-size: 8.5px; color: #9a6b00; background: #fff8e6; border-radius: 3px; padding: 2px 5px; }
+.review-card .rc-foot { display: flex; align-items: center; margin-top: 8px; }
+.review-card .rc-foot span { font-size: 8.5px; color: #b2b7bd; }
+.review-card .rc-foot button { margin-left: auto; font-size: 9px; color: #8a9099; }
+.review-empty { padding-top: 40px; }
